@@ -1,12 +1,18 @@
 # Super Robot Wars L — English Fan Translation
 
-An unofficial, free English fan translation of **Super Robot Wars L** for Nintendo DS, presented by **Gyasuke & Wakabayashy Workshop**.
+An unofficial, free English fan translation of **Super Robot Wars L** for Nintendo DS, presented by **Gyasuke**.
+
+**AI-assisted project:** This project makes use of artificial intelligence (AI) in translation, editorial and terminology review, ROM hacking, and tool development. The use of AI is disclosed for transparency. The translation remains under review, and community testing and feedback help identify and correct errors.
 
 The translation is distributed through an **offline HTML patcher**. The game itself is not included. You must provide your own clean Japanese game dump.
 
-**Current release:** 0.9.0 (cumulative English release; internal build FB97 ASCII P10)  
-**Last updated:** November 18, 2026  
-**Language:** English
+**Version:** 0.9.0 (FB97 ASCII P10)  
+**Release:** Public cumulative release  
+**Supported edition:** Original Japanese Nintendo DS release  
+**Translation language:** English  
+**Patcher interface language:** English.
+
+**Required file:** a clean, unmodified Japanese `.nds` ROM (128 MiB / 134,217,728 bytes) matching the checksum below.
 
 ## What's included
 
@@ -24,11 +30,16 @@ The translation is distributed through an **offline HTML patcher**. The game its
 - Previous battle and UI corrections, including the FB95 dynamic-marker fix in battle bank 176, FB96's reflow of **547 battle interventions** in banks 0 and 174 (removing **581 extra line breaks**), and FB97's **Enemy PU**, **All Foes** and **Iczer C/S** labels. The Iczer **Combine** and **Separate** commands are retained.
 - A standalone patcher for compatible desktop and Android browsers that works offline and does not upload your ROM.
 
+## What's new in 0.9.0
+
+- Native ASCII text reading, expanded names and revised Spirit and skill descriptions.
+- Improved Unit Stats name placement and Spirit alignment, with the earlier FB95–FB97 battle and interface fixes retained.
+
 ## Installation
 
 1. **Back up** your original Japanese `.nds` file and existing `.sav`, if any.
 2. Download the **0.9.0** patcher.
-3. Open `SRWL 0.9.0 FB97 P10.html` in a compatible browser on your computer or Android device.
+3. Open `SRWL_FB97_ASCII_P10_UNIT_ANCHOR_ANDROID_EN.html` in a compatible browser on your computer or Android device.
 4. Select your **clean, unmodified Japanese Super Robot Wars L ROM** (`.nds`). Do not select a ZIP archive or an already patched ROM.
 5. Click **Apply Patch**, then save the English-patched `.nds` file.
 6. Launch the generated ROM in a compatible emulator or on your own hardware.
@@ -58,7 +69,7 @@ The source filename may differ, but its contents must match the required checksu
 
 The filename still contains **FB97 ASCII P10** because that is the internal technical build name. The public release version is **0.9.0**.
 
-## Testing and project status
+## Compatibility and testing
 
 **Full-playthrough tester: Harrier Du Bois**
 
@@ -99,7 +110,7 @@ Please back up your save before reproducing a problem. **Do not upload copyright
 
 ## Credits
 
-- **Project and patch presentation:** Gyasuke & Wakabayashy Workshop
+**Project presentation and coordination:** Gyasuke.
 
 ### Testers
 
@@ -108,7 +119,7 @@ Please back up your save before reproducing a problem. **Do not upload copyright
 
 A huge thank you to Harrier Du Bois, Theoldnile, and everyone who has provided screenshots, bug reports, save files and testing feedback. Your help has been essential to improving this translation.
 
-## Legal notice and distribution
+## Distribution
 
 This is an **unofficial, non-commercial fan translation**. It is not affiliated with, sponsored by, or endorsed by Bandai Namco or the original rights holders. All original game content, trademarks and characters remain the property of their respective owners.
 
