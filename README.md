@@ -6,6 +6,8 @@ An unofficial, free English fan translation of **Super Robot Wars L** for Ninten
 
 The translation is distributed through an **offline HTML patcher**. The game itself is not included. You must provide your own clean Japanese game dump.
 
+**IMPORTANT — Browser compatibility:** The HTML patcher may not work correctly in some browsers, such as **Brave**. To avoid patching issues, the latest version of **Microsoft Edge or Google Chrome** is strongly recommended.
+
 **Version:** 0.9.0 (FB97 ASCII P10)  
 **Release:** Public cumulative release  
 **Supported edition:** Original Japanese Nintendo DS release  
