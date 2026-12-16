@@ -1,5 +1,7 @@
 # Super Robot Wars L — English Fan Translation
 
+[All project updates](https://github.com/gabalva98-hub/My-projects-status)
+
 An unofficial, free English fan translation of **Super Robot Wars L** for Nintendo DS, presented by **Gyasuke**.
 
 **AI-assisted project:** This project makes use of artificial intelligence (AI) in translation, editorial and terminology review, ROM hacking, and tool development. The use of AI is disclosed for transparency. The translation remains under review, and community testing and feedback help identify and correct errors.
@@ -15,6 +17,10 @@ The translation is distributed through an **offline HTML patcher**. The game its
 **Patcher interface language:** English.
 
 **Required file:** a clean, unmodified Japanese `.nds` ROM (128 MiB / 134,217,728 bytes) matching the checksum below.
+
+## Development update
+
+The public 0.9.0 patch below is in English. Build P55 is being tested with English and Latin American Spanish story and combat dialogue, English menus and optional custom battle music. The bilingual build has no public release date or version number yet.
 
 ## What's included
 
@@ -101,7 +107,7 @@ The unit-name overlap was reproduced in **melonDS 1.1** by loading a Chapter 37 
 - The earlier report of **Heero Yuy appearing during other pilots' combination attacks or new-attack events** was not reproduced in Harrier's final-boss tests. Other event triggers have not been exhaustively checked; please report any recurrence.
 - Other route choices, hidden or optional events, attack-unlock scenes, and different emulator or hardware setups may expose additional issues.
 
-If you encounter a crash, incorrect portrait, untranslated name, clipped dialogue or other UI problem, please open an issue in this GitLab project and, if possible, include:
+If you encounter a crash, incorrect portrait, untranslated name, clipped dialogue or other UI problem, please open an issue in [GitHub Issues](https://github.com/gabalva98-hub/-Super-Robot-Wars-L-Nds-English-Translation-AI-Assisted/issues) and, if possible, include:
 
 - The **patch version** (**0.9.0**) and emulator or hardware used.
 - The **chapter**, route choices, and relevant units or pilots.
