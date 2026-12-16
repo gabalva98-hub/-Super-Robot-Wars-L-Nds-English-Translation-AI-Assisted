@@ -22,6 +22,14 @@ The translation is distributed through an **offline HTML patcher**. The game its
 
 The public 0.9.0 patch below is in English. Build P55 is being tested with English and Latin American Spanish story and combat dialogue, English menus and optional custom battle music. The bilingual build has no public release date or version number yet.
 
+## Screenshots
+
+Actual screenshots of the published English 0.9.0 FB97 ASCII P10 build running in melonDS 1.1, at native Nintendo DS resolution. The patched ROM matches the SHA-256 listed below.
+
+| Title menu | Opening narration | Prologue dialogue |
+| --- | --- | --- |
+| ![Title menu](screenshots/l-menu.png) | ![Opening narration](screenshots/l-intro.png) | ![Prologue dialogue](screenshots/l-story.png) |
+
 ## What's included
 
 - English story translation and editorial text reflow. The earlier Story62 review covered **26,677 dialogue boxes in 59 internal story units** (source banks and branches, not 59 playable stages).
