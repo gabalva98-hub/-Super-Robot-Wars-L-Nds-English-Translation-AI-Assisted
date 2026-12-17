@@ -6,8 +6,6 @@ An unofficial, free fan translation of **Super Robot Wars L** for Nintendo DS, p
 
 **AI-assisted project:** This project makes use of artificial intelligence (AI) in translation, editorial and terminology review, ROM hacking, and tool development. The use of AI is disclosed for transparency. The translation remains under review, and community testing and feedback help identify and correct errors.
 
-The [0.9.1 release ZIP](https://github.com/gabalva98-hub/-Super-Robot-Wars-L-Nds-English-Translation-AI-Assisted/releases/download/v0.9.1/SRWL_0.9.1_EN_ES_P55_Vocal.zip) contains **only the standalone offline HTML patcher**. Music documentation and the optional converter are separate files in this repository. No game ROM is included: you must provide your own clean Japanese game dump.
-
 **Important — Browser compatibility:** Use an up-to-date **Google Chrome or Microsoft Edge** on PC or Android. Some browsers, including Brave, may fail during patching or MP3 decoding. Extract the release ZIP before opening the HTML patcher in your browser. Keep the tab open during processing; reduce the number or length of tracks or use a computer if your device runs out of memory.
 
 **Current version:** 0.9.1 (English / Latin American Spanish) — [Release](https://github.com/gabalva98-hub/-Super-Robot-Wars-L-Nds-English-Translation-AI-Assisted/releases/tag/v0.9.1)  
